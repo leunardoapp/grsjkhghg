@@ -1,0 +1,45 @@
+
+   INFO  Server running on [http://127.0.0.1:8000].
+
+  Press Ctrl+C to stop the server
+
+  2026-05-10 23:23:19 / ................................................ ~ 1s
+  2026-05-10 23:23:23 /dashboard/login ........................... ~ 500.48ms
+  2026-05-10 23:23:23 /css/filament/forms/forms.css?v=3.3.50.0 ..... ~ 0.09ms
+  2026-05-10 23:23:23 /css/filament/support/support.css?v=3.3.50.0 . ~ 0.19ms
+  2026-05-10 23:23:23 /css/filament/filament/app.css?v=3.3.50.0 .... ~ 0.25ms
+  2026-05-10 23:23:23 /js/filament/notifications/notifications.js?v=3.3.50.0  ~ 0.32ms
+  2026-05-10 23:23:23 /js/filament/filament/echo.js?v=3.3.50.0 ..... ~ 0.36ms
+  2026-05-10 23:23:23 /js/filament/support/support.js?v=3.3.50.0 ... ~ 0.45ms
+  2026-05-10 23:23:23 /livewire/livewire.js ........................ ~ 0.03ms
+  2026-05-10 23:23:23 /js/filament/filament/app.js?v=3.3.50.0 ...... ~ 0.33ms
+  2026-05-10 23:24:13 / ................................................ ~ 1s
+  2026-05-10 23:24:16 /dashboard/login ............................. ~ 0.10ms
+  2026-05-10 23:24:16 /css/filament/forms/forms.css?v=3.3.50.0 ..... ~ 0.03ms
+  2026-05-10 23:24:16 /css/filament/support/support.css?v=3.3.50.0 . ~ 0.08ms
+  2026-05-10 23:24:16 /css/filament/filament/app.css?v=3.3.50.0 .... ~ 0.18ms
+  2026-05-10 23:24:16 /js/filament/notifications/notifications.js?v=3.3.50.0  ~ 0.27ms
+  2026-05-10 23:24:16 /js/filament/support/support.js?v=3.3.50.0 ... ~ 0.32ms
+  2026-05-10 23:24:16 /js/filament/filament/echo.js?v=3.3.50.0 ..... ~ 0.38ms
+  2026-05-10 23:24:16 /js/filament/filament/app.js?v=3.3.50.0 ...... ~ 0.48ms
+  2026-05-10 23:24:16 /livewire/livewire.js ........................ ~ 0.12ms
+  2026-05-10 23:25:01 / ............................................ ~ 0.11ms
+  2026-05-10 23:25:04 /dashboard/login ............................. ~ 0.16ms
+  2026-05-10 23:25:04 /css/filament/forms/forms.css?v=3.3.50.0 ..... ~ 0.10ms
+  2026-05-10 23:25:04 /css/filament/support/support.css?v=3.3.50.0 . ~ 0.17ms
+  2026-05-10 23:25:04 /css/filament/filament/app.css?v=3.3.50.0 .... ~ 0.23ms
+  2026-05-10 23:25:04 /livewire/livewire.js ........................ ~ 0.03ms
+  2026-05-10 23:25:04 /js/filament/filament/app.js?v=3.3.50.0 ...... ~ 0.24ms
+  2026-05-10 23:25:04 /js/filament/notifications/notifications.js?v=3.3.50.0  ~ 0.67ms
+  2026-05-10 23:25:04 /js/filament/filament/echo.js?v=3.3.50.0 ..... ~ 0.72ms
+  2026-05-10 23:25:04 /js/filament/support/support.js?v=3.3.50.0 ... ~ 0.81ms
+  2026-05-10 23:31:49 / ............................................ ~ 0.13ms
+  2026-05-10 23:31:52 /dashboard/login ............................. ~ 0.11ms
+  2026-05-10 23:31:52 /css/filament/forms/forms.css?v=3.3.50.0 ..... ~ 0.03ms
+  2026-05-10 23:31:52 /css/filament/support/support.css?v=3.3.50.0 . ~ 0.07ms
+  2026-05-10 23:31:52 /css/filament/filament/app.css?v=3.3.50.0 .... ~ 0.13ms
+  2026-05-10 23:31:52 /js/filament/notifications/notifications.js?v=3.3.50.0  ~ 0.23ms
+  2026-05-10 23:31:52 /js/filament/support/support.js?v=3.3.50.0 ... ~ 0.28ms
+  2026-05-10 23:31:52 /js/filament/filament/echo.js?v=3.3.50.0 ..... ~ 0.34ms
+  2026-05-10 23:31:52 /js/filament/filament/app.js?v=3.3.50.0 ...... ~ 0.43ms
+  2026-05-10 23:31:52 /livewire/livewire.js ........................ ~ 0.34ms

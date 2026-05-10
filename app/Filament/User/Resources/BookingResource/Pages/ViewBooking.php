@@ -1,0 +1,11 @@
+<?php
+
+namespace App\Filament\User\Resources\BookingResource\Pages;
+
+use App\Filament\User\Resources\BookingResource;
+use Filament\Resources\Pages\ViewRecord;
+
+class ViewBooking extends ViewRecord
+{
+    protected static string $resource = BookingResource::class;
+}
